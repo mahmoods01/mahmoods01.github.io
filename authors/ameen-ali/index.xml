@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ameen Ali | Mahmood Sharif</title>
+    <link>/authors/ameen-ali/</link>
+      <atom:link href="/authors/ameen-ali/index.xml" rel="self" type="application/rss+xml" />
+    <description>Ameen Ali</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 01 Feb 2027 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>/images/icon_hu17ec3f4c5dad74ee902e9428b7d65766_36835_512x512_fill_lanczos_center_3.png</url>
+      <title>Ameen Ali</title>
+      <link>/authors/ameen-ali/</link>
+    </image>
+    
+    <item>
+      <title>Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models</title>
+      <link>/publication/eacl27-paj/</link>
+      <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+      <guid>/publication/eacl27-paj/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
