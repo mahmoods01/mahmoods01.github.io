@@ -13,10 +13,26 @@
     </image>
     
     <item>
+      <title>ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security</title>
+      <link>/publication/iclr27-attrack/</link>
+      <pubDate>Sat, 01 May 2027 00:00:00 +0000</pubDate>
+      <guid>/publication/iclr27-attrack/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Haste Makes Waste? Towards Safe Few-Step Text-to-Image Models</title>
       <link>/publication/oakland27-dice/</link>
       <pubDate>Sat, 01 May 2027 00:00:00 +0000</pubDate>
       <guid>/publication/oakland27-dice/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The TellTail of Embeddings: Fingerprinting Retrievers in Black-Box Systems</title>
+      <link>/publication/satml27-telltail/</link>
+      <pubDate>Sat, 01 May 2027 00:00:00 +0000</pubDate>
+      <guid>/publication/satml27-telltail/</guid>
       <description></description>
     </item>
     

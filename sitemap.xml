@@ -5,7 +5,16 @@
     <loc>/authors/admin/</loc>
     <lastmod>2027-05-01T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>/authors/matan-ben-tov/</loc>
+    <lastmod>2027-05-01T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>/publication_types/1/</loc>
+    <lastmod>2027-05-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/authors/abdullah-garra/</loc>
+    <lastmod>2027-05-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/publication/iclr27-attrack/</loc>
     <lastmod>2027-05-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>/authors/</loc>
@@ -20,6 +29,9 @@
     <loc>/</loc>
     <lastmod>2027-05-01T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>/authors/nathan-libman/</loc>
+    <lastmod>2027-05-01T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>/publication_types/</loc>
     <lastmod>2027-05-01T00:00:00+00:00</lastmod>
   </url><url>
@@ -30,6 +42,9 @@
     <lastmod>2027-05-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>/tags/</loc>
+    <lastmod>2027-05-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/publication/satml27-telltail/</loc>
     <lastmod>2027-05-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>/authors/ameen-ali/</loc>
@@ -43,9 +58,6 @@
   </url><url>
     <loc>/authors/ziyad-fahoum/</loc>
     <lastmod>2027-02-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>/authors/matan-ben-tov/</loc>
-    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>/publication/neurips26-tropt/</loc>
     <lastmod>2026-10-01T00:00:00+00:00</lastmod>
